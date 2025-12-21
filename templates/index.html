@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Web-Based Federated Learning for Diabetes Prediction</h1>
+
+<p>
+This system demonstrates a privacy-preserving diabetes prediction model using
+Federated Learning. Multiple hospitals train local models on their own data,
+and only model knowledge is shared.
+</p>
+
+<div class="cards">
+    <div class="card">
+        <h3>Diabetes Prediction</h3>
+        <p>Predict whether a patient is diabetic using the global federated model.</p>
+    </div>
+    <div class="card">
+        <h3>Model Comparison</h3>
+        <p>Compare Local Hospital Models with the Global Model.</p>
+    </div>
+    <div class="card">
+        <h3>IID vs Non-IID</h3>
+        <p>Visualize how data distribution affects model learning.</p>
+    </div>
+</div>
+{% endblock %}

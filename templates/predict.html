@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Diabetes Prediction</h2>
+
+<form method="POST" action="/predict" class="form">
+    <input type="number" name="Pregnancies" placeholder="Pregnancies" required>
+    <input type="number" name="Glucose" placeholder="Glucose" required>
+
+    <input type="number" name="BloodPressure" placeholder="Blood Pressure" required>
+    <input type="number" name="SkinThickness" placeholder="Skin Thickness" required>
+
+    <input type="number" name="Insulin" placeholder="Insulin" required>
+    <input type="number" step="any" name="BMI" placeholder="BMI" required>
+
+    <input type="number" step="any" name="DiabetesPedigreeFunction" placeholder="Diabetes Pedigree Function" required>
+    <input type="number" name="Age" placeholder="Age" required>
+
+    <button type="submit">Predict</button>
+</form>
+
+{% if result %}
+<hr>
+<h3>Prediction Result</h3>
+<p><strong>Status:</strong> {{ result }}</p>
+<p><strong>Probability:</strong> {{ probability }}</p>
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,42 @@
+# -------- Python --------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# -------- Virtual Environment --------
+venv/
+env/
+.venv/
+
+# -------- Environment Variables --------
+.env
+
+# -------- Jupyter --------
+.ipynb_checkpoints/
+
+# -------- OS Files --------
+.DS_Store
+Thumbs.db
+
+# -------- IDE / Editor --------
+.vscode/
+.idea/
+*.swp
+
+# -------- Model Files --------
+models/*.h5
+
+# -------- Data Files --------
+data/*.csv
+
+# -------- Logs --------
+logs/
+
+# -------- Flask --------
+instance/
+
+# -------- Build / Cache --------
+build/
+dist/

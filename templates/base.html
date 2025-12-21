@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Federated Diabetes Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Federated Diabetes System</div>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/predict">Prediction</a></li>
+        <li><a href="/comparison">Comparison</a></li>
+        <li><a href="/iid-non-iid">IID vs Non-IID</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <!-- CONTENT WILL COME HERE -->
+    {% block content %}
+    {% endblock %}
+</div>
+
+</body>
+</html>
